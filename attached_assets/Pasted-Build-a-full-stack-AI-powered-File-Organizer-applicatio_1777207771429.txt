@@ -1,0 +1,101 @@
+Build a full-stack AI-powered File Organizer application with backend, frontend, and AI integration.
+
+REQUIREMENTS:
+
+1. BACKEND (Node.js + Express)
+
+* Implement REST APIs:
+
+  * POST /upload → upload file using multer
+  * GET /dashboard → return count of files per category
+  * GET /files → return all files with category
+  * GET /search?q= → search files by name
+  * GET /decrypt → decrypt encrypted files and download
+
+* Store files locally in a structured directory:
+  categorized/
+  Images/
+  Videos/
+  Resume/
+  Invoice/
+  Notes/
+  Others/
+
+* Rule-based classification:
+
+  * Images → .jpg, .png
+  * Videos → .mp4, .avi
+
+* Integrate with Python AI service for document classification
+
+2. AI SERVICE (Python Flask)
+
+* Endpoint: POST /predict
+* Accept file upload
+* Extract text from:
+
+  * .txt
+  * .pdf (PyPDF2)
+  * .docx (python-docx)
+* Use TF-IDF vectorizer
+* Train Naive Bayes classifier
+* Predict category:
+
+  * Resume
+  * Invoice
+  * Notes
+* Return JSON response
+
+3. ENCRYPTION (SECURITY)
+
+* Use AES-256 encryption (Node.js crypto module)
+* Automatically encrypt sensitive files:
+
+  * Invoice
+  * Medical
+  * Bank
+* Save encrypted files with .enc extension
+* Decrypt files on request using API
+
+4. FRONTEND (React)
+
+* Upload file component
+* Dashboard with cards showing file counts
+* Search bar to filter files
+* File list with category labels
+* Decrypt button for sensitive files
+* Clean modern UI with responsive layout
+
+5. DATA FLOW
+   React → Node backend → Python AI → Node → File storage
+
+6. PROJECT STRUCTURE
+
+* server.js (Node backend)
+* /uploads
+* /categorized
+* /ai/ai_model.py
+* /client (React frontend)
+
+7. TRAINING DATA
+   Include a small dataset (CSV) with text samples for:
+
+* Resume
+* Invoice
+* Notes
+* Code
+
+8. IMPLEMENTATION DETAILS
+
+* Use async/await
+* Handle errors properly
+* Prevent file overwrite
+* Modular code structure
+
+OUTPUT:
+Generate complete working code for:
+
+* Node.js backend
+* Python AI service
+* React frontend
+* Include setup instructions (npm install, pip install, run commands)

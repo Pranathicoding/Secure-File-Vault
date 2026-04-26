@@ -1,0 +1,77 @@
+{
+  "files": [
+    {
+      "id": "f8f9f8314c98278d",
+      "name": "secret.txt",
+      "category": "Documents",
+      "size": 13,
+      "mimeType": "text/plain",
+      "uploadedAt": "2026-04-26T12:58:40.920Z",
+      "relativePath": "Documents/secret.txt.enc",
+      "locked": true,
+      "encrypted": true,
+      "encryptedWithPassword": true,
+      "encryptionMeta": {
+        "algo": "aes-256-gcm",
+        "salt": "aoUwwhF/6SiJIRggRRXhkg==",
+        "iv": "mt+kUc9tMpf/923w",
+        "authTag": "TkiA+8SfzHO4xhHfEf/C/w=="
+      },
+      "passwordHash": "65aacbbdf8e3e0f1aaf33f3573948715773ae5e13d34965f3551967bbd2f261584238cd97d4c09fb6ab4e93d1489d5a6d7e84d44c3a8cb80992e6d18f12d3270",
+      "passwordSalt": "7efd2180c38b7c101eac12e38bcabfde",
+      "originalExt": ".txt"
+    },
+    {
+      "id": "4f380d438e2d9c3d",
+      "name": "notes-shopping.txt",
+      "category": "Notes",
+      "size": 14,
+      "mimeType": "text/plain",
+      "uploadedAt": "2026-04-26T12:58:40.965Z",
+      "relativePath": "Notes/notes-shopping.txt",
+      "locked": false,
+      "encrypted": false,
+      "encryptedWithPassword": false,
+      "originalExt": ".txt"
+    },
+    {
+      "id": "4370a5a777aa36dd",
+      "name": "script.js",
+      "category": "Code",
+      "size": 18,
+      "mimeType": "application/octet-stream",
+      "uploadedAt": "2026-04-26T12:58:41.008Z",
+      "relativePath": "Code/script.js",
+      "locked": false,
+      "encrypted": false,
+      "encryptedWithPassword": false,
+      "originalExt": ".js"
+    },
+    {
+      "id": "35e81931229216db",
+      "name": "data.json",
+      "category": "Code",
+      "size": 16,
+      "mimeType": "application/octet-stream",
+      "uploadedAt": "2026-04-26T12:59:05.122Z",
+      "relativePath": "Code/data.json",
+      "locked": false,
+      "encrypted": false,
+      "encryptedWithPassword": false,
+      "originalExt": ".json"
+    },
+    {
+      "id": "d596c1c5003ad4b4",
+      "name": "song.mp3",
+      "category": "Audio",
+      "size": 5,
+      "mimeType": "application/octet-stream",
+      "uploadedAt": "2026-04-26T12:59:05.166Z",
+      "relativePath": "Audio/song.mp3",
+      "locked": false,
+      "encrypted": false,
+      "encryptedWithPassword": false,
+      "originalExt": ".mp3"
+    }
+  ]
+}
