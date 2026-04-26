@@ -83,7 +83,7 @@ export default function Login() {
         </div>
 
         <p className="text-center text-xs text-muted-foreground max-w-xs mx-auto">
-          Default credentials are admin@example.com / admin. Change these via APP_USERNAME and APP_PASSWORD.
+          Sign in with any email and password to access your vault.
         </p>
       </div>
     </div>

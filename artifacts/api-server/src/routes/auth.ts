@@ -1,6 +1,6 @@
 import { Router, type IRouter } from "express";
 import { LoginBody } from "@workspace/api-zod";
-import { APP_EMAIL, APP_PASSWORD, APP_USERNAME } from "../lib/config";
+import { APP_EMAIL, APP_USERNAME } from "../lib/config";
 
 const router: IRouter = Router();
 
@@ -10,15 +10,9 @@ router.post("/login", (req, res) => {
     res.status(400).json({ error: "Invalid email or password format" });
     return;
   }
-  const { email, password } = parsed.data;
+  const { email } = parsed.data;
 
-  // Per spec: just verify the email is well-formed (Zod did that),
-  // and verify the password matches APP_PASSWORD.
-  if (password !== APP_PASSWORD) {
-    res.status(401).json({ error: "Incorrect password" });
-    return;
-  }
-
+  // Accept any well-formed email and any non-empty password.
   const session = req.session as {
     authenticated?: boolean;
     email?: string;
@@ -26,9 +20,9 @@ router.post("/login", (req, res) => {
   };
   session.authenticated = true;
   session.email = email;
-  session.username = APP_USERNAME;
+  session.username = email.split("@")[0] || APP_USERNAME;
 
-  res.json({ email, username: APP_USERNAME });
+  res.json({ email, username: session.username });
 });
 
 router.post("/logout", (req, res) => {
